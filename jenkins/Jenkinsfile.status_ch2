@@ -6,7 +6,7 @@ pipeline {
     }
 
     agent {
-        label 'linard'
+        label 'balfrin'
     }
 
     triggers {
