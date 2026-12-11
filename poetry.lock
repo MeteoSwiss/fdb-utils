@@ -870,36 +870,32 @@ reference = "pypi-mch"
 
 [[package]]
 name = "eccodeslib"
-version = "2.47.3.23"
+version = "2.50.0.33"
 description = "\"eccodeslib\""
 optional = false
 python-versions = "*"
 groups = ["main", "dev"]
 files = [
-    {file = "eccodeslib-2.47.3.23-cp310-cp310-macosx_13_0_arm64.whl", hash = "sha256:3b2ea6aa2838044944747bc5668381d960dd53aecfd4c161839fb6431775f04a"},
-    {file = "eccodeslib-2.47.3.23-cp310-cp310-macosx_13_0_x86_64.whl", hash = "sha256:cd9443fdf1fafd2c3cbeb1ef1ccf11ed65ab78e7c4fcce67aa5a202daf5deac2"},
-    {file = "eccodeslib-2.47.3.23-cp310-cp310-manylinux_2_28_aarch64.whl", hash = "sha256:1786c3cbaee4438acb364d70ccaaf3510b596b53947ffc8e02d25c67d20af33a"},
-    {file = "eccodeslib-2.47.3.23-cp310-cp310-manylinux_2_28_x86_64.whl", hash = "sha256:41d24be1d4b8e050047248435f646d471956d04114723a0ffe7cce7842dac36a"},
-    {file = "eccodeslib-2.47.3.23-cp311-cp311-macosx_13_0_arm64.whl", hash = "sha256:baea2cf2cc9f9953ddf52a0d0baab981b7e0da53b5759fe549c344b291fb548a"},
-    {file = "eccodeslib-2.47.3.23-cp311-cp311-macosx_13_0_x86_64.whl", hash = "sha256:09e410b0416328a4a565564f088036a46ae378f403c88f06401c5c37a1cb9e06"},
-    {file = "eccodeslib-2.47.3.23-cp311-cp311-manylinux_2_28_aarch64.whl", hash = "sha256:f687f367519fdd0a6400c65cbf3ceb5b329931e33268e8564070126bb5572546"},
-    {file = "eccodeslib-2.47.3.23-cp311-cp311-manylinux_2_28_x86_64.whl", hash = "sha256:636812088de1d34b97be1dae5724c5621af9cf845e8369f44831ed55895579d1"},
-    {file = "eccodeslib-2.47.3.23-cp312-cp312-macosx_13_0_arm64.whl", hash = "sha256:7f756da0602aa0860f8b30513757d4b89a68fe3dd65a394c0ffbdde80569d522"},
-    {file = "eccodeslib-2.47.3.23-cp312-cp312-macosx_13_0_x86_64.whl", hash = "sha256:c5834ffebdadf20b4acc348bb1a2aaba64af39516126515172853cf742e652ca"},
-    {file = "eccodeslib-2.47.3.23-cp312-cp312-manylinux_2_28_aarch64.whl", hash = "sha256:b8705a6481a65e1721c0052cdd03d470b8ac97178690b84c723a795e1897c730"},
-    {file = "eccodeslib-2.47.3.23-cp312-cp312-manylinux_2_28_x86_64.whl", hash = "sha256:d6e8d872757d3df1832d6b7c2ed42f40fafa4f4ccec27a25cfeece6328216e1f"},
-    {file = "eccodeslib-2.47.3.23-cp313-cp313-macosx_13_0_arm64.whl", hash = "sha256:dddc7ed96edcb255774cea18eafe8557923d87a61accf7adc450238bfee87bab"},
-    {file = "eccodeslib-2.47.3.23-cp313-cp313-macosx_13_0_x86_64.whl", hash = "sha256:aede18581788b57602d956049dcf791a25288dbd59404f0e37e40eb42d8d7f5b"},
-    {file = "eccodeslib-2.47.3.23-cp313-cp313-manylinux_2_28_aarch64.whl", hash = "sha256:57a757aec2ee40c21eaf67af5eef2ae43d29cf6ab5b3ff1de9064713e5e9c47a"},
-    {file = "eccodeslib-2.47.3.23-cp313-cp313-manylinux_2_28_x86_64.whl", hash = "sha256:6b75b9ae432fd1bb04159a598aa162d1c0eff8a4339391cbfc2f11f4e61ac02e"},
-    {file = "eccodeslib-2.47.3.23-cp314-cp314-macosx_13_0_arm64.whl", hash = "sha256:e5ed1951906af1988452902c8537ab41a3f0b35b232a6abf52bfb010fbfd1fbf"},
-    {file = "eccodeslib-2.47.3.23-cp314-cp314-macosx_13_0_x86_64.whl", hash = "sha256:f19a5f597483fb95a0df63f5544aee3a085061c58e3f73671ac198f6c5e2700f"},
-    {file = "eccodeslib-2.47.3.23-cp314-cp314-manylinux_2_28_aarch64.whl", hash = "sha256:4eb4de13d0d6ba0c87e8ebd97303f3ed4617fd8ded752e95df9d3da404eade4d"},
-    {file = "eccodeslib-2.47.3.23-cp314-cp314-manylinux_2_28_x86_64.whl", hash = "sha256:c9de700650819c306ec608cd228b9d7c4806783d0d1428280dc2cd2fcb3b2f36"},
+    {file = "eccodeslib-2.50.0.33-cp311-cp311-macosx_15_0_arm64.whl", hash = "sha256:e5b21857e6a01cbb62cf1492a5d4d004542a1a29a549574a28d1bdf476ed5190"},
+    {file = "eccodeslib-2.50.0.33-cp311-cp311-macosx_15_0_x86_64.whl", hash = "sha256:b936c74e35dfea5dfd76ded47b13880bad2b84242f7033ac6b392c0dd13364b0"},
+    {file = "eccodeslib-2.50.0.33-cp311-cp311-manylinux_2_28_aarch64.whl", hash = "sha256:b9e82e973e9e5e7623f4940037b190ceb1c61eaed316d00de15a5173ea2e428f"},
+    {file = "eccodeslib-2.50.0.33-cp311-cp311-manylinux_2_28_x86_64.whl", hash = "sha256:885fab767bbfde0158c22dfb704d9a9a94f3655eab31ff5d60caf6e59f76b824"},
+    {file = "eccodeslib-2.50.0.33-cp312-cp312-macosx_15_0_arm64.whl", hash = "sha256:7112c65beb2fa3e92b8c67a34682b446804805af5cbba305f0e890443540e8ba"},
+    {file = "eccodeslib-2.50.0.33-cp312-cp312-macosx_15_0_x86_64.whl", hash = "sha256:e928e2ffa6b333c7490bc673b0439ec8126ff6420157939387bfe4a16db96071"},
+    {file = "eccodeslib-2.50.0.33-cp312-cp312-manylinux_2_28_aarch64.whl", hash = "sha256:1fbd1822f873357f2e43c5d53e4d6a98d9a3b951cb7e87dd5b510fdf4a1f7f5f"},
+    {file = "eccodeslib-2.50.0.33-cp312-cp312-manylinux_2_28_x86_64.whl", hash = "sha256:2882ae4af133f62632e73bb6e3d4b63fd45967cbc0e2999998c8217209a8a199"},
+    {file = "eccodeslib-2.50.0.33-cp313-cp313-macosx_15_0_arm64.whl", hash = "sha256:d37f283de71ebe3575a24045ee27d1c3687fadb47fe07014b7afaff3bca8b5ae"},
+    {file = "eccodeslib-2.50.0.33-cp313-cp313-macosx_15_0_x86_64.whl", hash = "sha256:6cf93e3d056ec7a34ac501e84311c17f1cfeec7b8865b77b498987c9329aee24"},
+    {file = "eccodeslib-2.50.0.33-cp313-cp313-manylinux_2_28_aarch64.whl", hash = "sha256:6a55b0c9584c8347650fcceb3157943f3853e3e396184b578d51865630fc41b1"},
+    {file = "eccodeslib-2.50.0.33-cp313-cp313-manylinux_2_28_x86_64.whl", hash = "sha256:e6e293f8d25d38e283e0b681ce185c798618b8b81439e7b1e77a51df965a3cd1"},
+    {file = "eccodeslib-2.50.0.33-cp314-cp314-macosx_15_0_arm64.whl", hash = "sha256:8b7ed0b6c509553d3c0b7e5015aefa07e3218977e381809d2c73c5226ba50bfa"},
+    {file = "eccodeslib-2.50.0.33-cp314-cp314-macosx_15_0_x86_64.whl", hash = "sha256:520116b8168a35c60ec85145d20e92c8ce5e0c2e6bef0494e51c546a01da35c9"},
+    {file = "eccodeslib-2.50.0.33-cp314-cp314-manylinux_2_28_aarch64.whl", hash = "sha256:c329b8637a5cc0b911c55a2e432c2cb7286157c241628e6534b7711323b3bafb"},
+    {file = "eccodeslib-2.50.0.33-cp314-cp314-manylinux_2_28_x86_64.whl", hash = "sha256:ee500b2244ab3ad6a924051f9ff71f481358dab8fc9f558f3efb4f90f4072b96"},
 ]
 
 [package.dependencies]
-eckitlib = "2.1.0.23"
+eckitlib = "2.5.0.33"
 
 [package.source]
 type = "legacy"
@@ -908,33 +904,65 @@ reference = "pypi-mch"
 
 [[package]]
 name = "eckitlib"
-version = "2.1.0.23"
+version = "2.5.0.33"
 description = "\"eckitlib\""
 optional = false
 python-versions = "*"
 groups = ["main", "dev"]
 files = [
-    {file = "eckitlib-2.1.0.23-cp310-cp310-macosx_13_0_arm64.whl", hash = "sha256:843a42032ddc56b59fcd2b329d64936f9fbe278242e1a10f116a654d224946ef"},
-    {file = "eckitlib-2.1.0.23-cp310-cp310-macosx_13_0_x86_64.whl", hash = "sha256:954d9fb93611c2725e6b11477d086e463d58bad031970e497639c3c557e16b0c"},
-    {file = "eckitlib-2.1.0.23-cp310-cp310-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:4918651757ab44b83c71cdb89609dad19880e7d373af6f7198f643f12c68203f"},
-    {file = "eckitlib-2.1.0.23-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:5354fc0459c56e15d459da7758db357a750798eb985147b39a4b88e75206a2b9"},
-    {file = "eckitlib-2.1.0.23-cp311-cp311-macosx_13_0_arm64.whl", hash = "sha256:327efe9f9fcae6408764647a8956f3fbcc56277926f3a2357de9aa9a4b8b6f3e"},
-    {file = "eckitlib-2.1.0.23-cp311-cp311-macosx_13_0_x86_64.whl", hash = "sha256:758d42ebced900607eccde797d5601f30aae7e9391121f97178531c4c67c4d30"},
-    {file = "eckitlib-2.1.0.23-cp311-cp311-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:fe75d65b4c4c0d1d5c455b3c4cd11e78f68186cb8335036b205c4925a0aba71b"},
-    {file = "eckitlib-2.1.0.23-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:7e58e9bfb22c43bc715669ca28b40bfcf0a6baab58e1a7f2246b46139d7b7701"},
-    {file = "eckitlib-2.1.0.23-cp312-cp312-macosx_13_0_arm64.whl", hash = "sha256:40991faf158d3f66254c35abea9dd483ac3c32d999aaa505238740f6005d18be"},
-    {file = "eckitlib-2.1.0.23-cp312-cp312-macosx_13_0_x86_64.whl", hash = "sha256:0306dffa71e64a388691255adc26d8db3b510cb08a57a592362d9be8dd56a47d"},
-    {file = "eckitlib-2.1.0.23-cp312-cp312-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:245a2572303d474c19c24d9c3f9a0cf6bca0faa8062416740370f6adc403ddc2"},
-    {file = "eckitlib-2.1.0.23-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:701686f9ab338c4523eaf2bb87fd6da990043ec03e79bf1827bf3a66ae4b76e0"},
-    {file = "eckitlib-2.1.0.23-cp313-cp313-macosx_13_0_arm64.whl", hash = "sha256:74f55006599ad0a1499d85ae011d506ae87af37c6ec68bdb981075d2f890cede"},
-    {file = "eckitlib-2.1.0.23-cp313-cp313-macosx_13_0_x86_64.whl", hash = "sha256:c310d645a68836a8368e5ff2a84694974ad122dc30aead6f1d98d0375055101e"},
-    {file = "eckitlib-2.1.0.23-cp313-cp313-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:49f69a561ccfeb08a8ba960839c4ed337150b384faba062e78118390b74271eb"},
-    {file = "eckitlib-2.1.0.23-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:b0046e7d04ccfb396c05ec10b24dd8c4bbd605edfe60cab8322d4e77e8437402"},
-    {file = "eckitlib-2.1.0.23-cp314-cp314-macosx_13_0_arm64.whl", hash = "sha256:be0e9bf4d7f50f9d0e932c5e82d7665e3fd833e506d2d33e50439909ac98c15f"},
-    {file = "eckitlib-2.1.0.23-cp314-cp314-macosx_13_0_x86_64.whl", hash = "sha256:f7fae4077c7a3b73ca8bc3385d8aa7955f655cfe02fe0a0c63f3dbdc97ab1ffa"},
-    {file = "eckitlib-2.1.0.23-cp314-cp314-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:95308e2410b6233507c1676eb82b74d8118a1dc80840cf846bf0c2582bf5a929"},
-    {file = "eckitlib-2.1.0.23-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:80e9c6343545a49f942ce12ced078dd7428728e6e75043b06d617b3f60729621"},
+    {file = "eckitlib-2.5.0.33-cp311-cp311-macosx_15_0_arm64.whl", hash = "sha256:612d52943165efacb381f410e47e720f76ef1dfca3b15f3d4bd5edf378d84227"},
+    {file = "eckitlib-2.5.0.33-cp311-cp311-macosx_15_0_x86_64.whl", hash = "sha256:d203c445dd5ed380318b5e7bad25102ba8b337caab57d43ab334d81a8d4fb913"},
+    {file = "eckitlib-2.5.0.33-cp311-cp311-manylinux_2_28_aarch64.whl", hash = "sha256:d4e0d1ffc87d8943bd71238d95d6a481e7a88324e6f77bf20d871746e903d24c"},
+    {file = "eckitlib-2.5.0.33-cp311-cp311-manylinux_2_28_x86_64.whl", hash = "sha256:492b96f09cd644f844152d8bdae23dcff0b2daf2c20b33c16f0f3b9311cdf413"},
+    {file = "eckitlib-2.5.0.33-cp312-cp312-macosx_15_0_arm64.whl", hash = "sha256:2109ad99cb52de84577354d1dc79e4b6a5232eaa14b1d0c476a9217ca8a2e152"},
+    {file = "eckitlib-2.5.0.33-cp312-cp312-macosx_15_0_x86_64.whl", hash = "sha256:516b0972461d5c3f03e5a89e3eceaa8d41acf6d6d75bf7b4e36fd94d4027868e"},
+    {file = "eckitlib-2.5.0.33-cp312-cp312-manylinux_2_28_aarch64.whl", hash = "sha256:cd5c7cefe540537b14519f30d50d77e4c61270bc58658224a5bcead7a827905f"},
+    {file = "eckitlib-2.5.0.33-cp312-cp312-manylinux_2_28_x86_64.whl", hash = "sha256:832b4098ffc78a2baada10e725117c90e7a23a06937315d9982db88b2df1f9ac"},
+    {file = "eckitlib-2.5.0.33-cp313-cp313-macosx_15_0_arm64.whl", hash = "sha256:5b9a6d9e5205db3d41ccfecfc17c095716089ccef01b2f8502701623b9c0bb69"},
+    {file = "eckitlib-2.5.0.33-cp313-cp313-macosx_15_0_x86_64.whl", hash = "sha256:80cd6fbabff348825332fd9dc555631c2bf01900f9a618f6ad4021344167e6a4"},
+    {file = "eckitlib-2.5.0.33-cp313-cp313-manylinux_2_28_aarch64.whl", hash = "sha256:da150a715e12592814e894e2692a7c08a99c1137c41d6e86e7f97fb35932b7f4"},
+    {file = "eckitlib-2.5.0.33-cp313-cp313-manylinux_2_28_x86_64.whl", hash = "sha256:644344cce1bb47d410c44fa08312b47aa7ea9ee5fecd3727186e539a5e5423e7"},
+    {file = "eckitlib-2.5.0.33-cp314-cp314-macosx_15_0_arm64.whl", hash = "sha256:52ccafa54366fef644458b8f0f632585730839ec2a90f965812a52f0cad23083"},
+    {file = "eckitlib-2.5.0.33-cp314-cp314-macosx_15_0_x86_64.whl", hash = "sha256:00afc20a7f40dc630bec76d312420f48de4e1f9b6dae3144b5ff9fa27344b4e2"},
+    {file = "eckitlib-2.5.0.33-cp314-cp314-manylinux_2_28_aarch64.whl", hash = "sha256:694a8462acf29f25a04a1a0c1f64edbc32d668e1b230bf1887a0cd1fe6de7455"},
+    {file = "eckitlib-2.5.0.33-cp314-cp314-manylinux_2_28_x86_64.whl", hash = "sha256:15d61e597e7dc54bbd4bd4d6df001b9c212a8f19f9f7e1b9952db0fe3b7939e0"},
 ]
+
+[package.source]
+type = "legacy"
+url = "https://service.meteoswiss.ch/nexus/repository/python-all/simple"
+reference = "pypi-mch"
+
+[[package]]
+name = "fdb5lib"
+version = "5.25.0.33"
+description = "\"fdb5lib\""
+optional = false
+python-versions = "*"
+groups = ["main"]
+files = [
+    {file = "fdb5lib-5.25.0.33-cp311-cp311-macosx_15_0_arm64.whl", hash = "sha256:9db5a107f8bc51c7bf12ffed05bb1fc91a2d1ade80a9f12b453db88ab45ad2f3"},
+    {file = "fdb5lib-5.25.0.33-cp311-cp311-macosx_15_0_x86_64.whl", hash = "sha256:89fc6c1af5309e0339b4089ae5e2bc570c1e1c2d3603d112c51dcc29cb31128a"},
+    {file = "fdb5lib-5.25.0.33-cp311-cp311-manylinux_2_28_aarch64.whl", hash = "sha256:8719dc5dc1fab815637deb53617ca1da5a6a147c3e71544327692f0a463c694c"},
+    {file = "fdb5lib-5.25.0.33-cp311-cp311-manylinux_2_28_x86_64.whl", hash = "sha256:21101b0bad40ae8c7b154953c317372cf4faadcb313d24584407faacc965a468"},
+    {file = "fdb5lib-5.25.0.33-cp312-cp312-macosx_15_0_arm64.whl", hash = "sha256:e78963c17f4e873330a08f6e65654b3db03843f99153e87c233fe4ba472410c1"},
+    {file = "fdb5lib-5.25.0.33-cp312-cp312-macosx_15_0_x86_64.whl", hash = "sha256:1f58363093c36dfa3e4877e74953e5adc407627f08b28fb43089729183807bc5"},
+    {file = "fdb5lib-5.25.0.33-cp312-cp312-manylinux_2_28_aarch64.whl", hash = "sha256:430d915c8bbd348991edc48d2467c148c7581fb5163e36daa664dc29f1bd246d"},
+    {file = "fdb5lib-5.25.0.33-cp312-cp312-manylinux_2_28_x86_64.whl", hash = "sha256:0c3c0406b91ed9339273bb5a03325609591c6c4ffd650823c9bca1d1f3f2bb06"},
+    {file = "fdb5lib-5.25.0.33-cp313-cp313-macosx_15_0_arm64.whl", hash = "sha256:723fc964d3364dc78e0cd0ec8ddc72306bdaace9bd2f1cb3c7c2f26a0eee7bf2"},
+    {file = "fdb5lib-5.25.0.33-cp313-cp313-macosx_15_0_x86_64.whl", hash = "sha256:9c5614c06ef388444e5c04f05832c2bfae620508734050c77b33fdcde410d2f6"},
+    {file = "fdb5lib-5.25.0.33-cp313-cp313-manylinux_2_28_aarch64.whl", hash = "sha256:4e273925e09abb70e57f185dad9dad5aba107ee29305d709f229e6ba8c172c9f"},
+    {file = "fdb5lib-5.25.0.33-cp313-cp313-manylinux_2_28_x86_64.whl", hash = "sha256:edca365b8aa488bef954bbce11d23ae2ccd0c943472e8aea29d1edb503b5c106"},
+    {file = "fdb5lib-5.25.0.33-cp314-cp314-macosx_15_0_arm64.whl", hash = "sha256:fd4d7970bf554a27d0cf900dc6d4dbc18aee67133ad6b70b2e2829d21110d3e1"},
+    {file = "fdb5lib-5.25.0.33-cp314-cp314-macosx_15_0_x86_64.whl", hash = "sha256:5372c3390fd9d4c8d0b22180c87e4453bd5eb6e95d011f1b4f8b94daed1576a0"},
+    {file = "fdb5lib-5.25.0.33-cp314-cp314-manylinux_2_28_aarch64.whl", hash = "sha256:efa5e36df1417a2759bcdf869f087d8ebcb81e67c38e0521a9fff4812fb76b90"},
+    {file = "fdb5lib-5.25.0.33-cp314-cp314-manylinux_2_28_x86_64.whl", hash = "sha256:aad6b8b853ab23a6a2870fc6076b26b288b1a1d536d1c65e3bc8c83438e28496"},
+]
+
+[package.dependencies]
+eccodeslib = "2.50.0.33"
+eckitlib = "2.5.0.33"
+metkitlib = "1.22.0.33"
 
 [package.source]
 type = "legacy"
@@ -1792,6 +1820,41 @@ url = "https://service.meteoswiss.ch/nexus/repository/python-all/simple"
 reference = "pypi-mch"
 
 [[package]]
+name = "metkitlib"
+version = "1.22.0.33"
+description = "\"metkitlib\""
+optional = false
+python-versions = "*"
+groups = ["main"]
+files = [
+    {file = "metkitlib-1.22.0.33-cp311-cp311-macosx_15_0_arm64.whl", hash = "sha256:533a35880d929fd2203360ad9134a3d849e5b6616acd73262f9ccc55d57cf147"},
+    {file = "metkitlib-1.22.0.33-cp311-cp311-macosx_15_0_x86_64.whl", hash = "sha256:9b1517849acd87a72b017d02bcc4fdbb7a3d90d939670562b8a170bb3a522d66"},
+    {file = "metkitlib-1.22.0.33-cp311-cp311-manylinux_2_28_aarch64.whl", hash = "sha256:09cfbf02e2180709d0de6d3f34f7d6ca803e34e1f011f9a5523988416827e71f"},
+    {file = "metkitlib-1.22.0.33-cp311-cp311-manylinux_2_28_x86_64.whl", hash = "sha256:34413561a42bc90992ea72439022072905d6a6be990060f68658d871d7fb3036"},
+    {file = "metkitlib-1.22.0.33-cp312-cp312-macosx_15_0_arm64.whl", hash = "sha256:297ecab1a0e438f4d77f5d8b91428d56bd08920523032f59238b38e4fb8be069"},
+    {file = "metkitlib-1.22.0.33-cp312-cp312-macosx_15_0_x86_64.whl", hash = "sha256:5d4bc99a8154efda0e58135bb7b60b1c1a1f6db2fd414eafad586fb5ca38b7b4"},
+    {file = "metkitlib-1.22.0.33-cp312-cp312-manylinux_2_28_aarch64.whl", hash = "sha256:0872c79d53ccdd65ea1b72322531f33bbcecc556ee2fe82b48058bea2749cbc6"},
+    {file = "metkitlib-1.22.0.33-cp312-cp312-manylinux_2_28_x86_64.whl", hash = "sha256:e89bb422d52f952e0413ddbeedcd1ad03d68a052c91c4ae288568cb526ce81e3"},
+    {file = "metkitlib-1.22.0.33-cp313-cp313-macosx_15_0_arm64.whl", hash = "sha256:675b3baadcbe3627cebe046985d2d61e13f1d746a505f71a6d1ad81a96894fb0"},
+    {file = "metkitlib-1.22.0.33-cp313-cp313-macosx_15_0_x86_64.whl", hash = "sha256:1c5f16bd2643bcece9d56bd70063c0cb6a3d3538ea405f19a2ddd854bdfb0c54"},
+    {file = "metkitlib-1.22.0.33-cp313-cp313-manylinux_2_28_aarch64.whl", hash = "sha256:bcdeda5960bb04e3eb814f5ae5cbccea5dec3c5c8d09af01889abb5805241aea"},
+    {file = "metkitlib-1.22.0.33-cp313-cp313-manylinux_2_28_x86_64.whl", hash = "sha256:56e821c06e9715e96af6394c3a970d6f03b157e459bc26f55249b540062c3a38"},
+    {file = "metkitlib-1.22.0.33-cp314-cp314-macosx_15_0_arm64.whl", hash = "sha256:c42896f560ced5938984fd0a5bbaa9f5fea547a2ad57a4570cdd515d65a48ade"},
+    {file = "metkitlib-1.22.0.33-cp314-cp314-macosx_15_0_x86_64.whl", hash = "sha256:ecdf3873c78bdafb29a3830ab1530d8dab25ea4cd3876a1c9a8d1065f03a4d32"},
+    {file = "metkitlib-1.22.0.33-cp314-cp314-manylinux_2_28_aarch64.whl", hash = "sha256:4bfb3e0f5c5cf015569e806e3311fc73d593d2cc476c8b4ed8e6fc9bc0c2a8fb"},
+    {file = "metkitlib-1.22.0.33-cp314-cp314-manylinux_2_28_x86_64.whl", hash = "sha256:28e8d44bf9175925877ccb3a8ea665d0c2507f6edac2e4df76d8fdaf68c0b091"},
+]
+
+[package.dependencies]
+eccodeslib = "2.50.0.33"
+eckitlib = "2.5.0.33"
+
+[package.source]
+type = "legacy"
+url = "https://service.meteoswiss.ch/nexus/repository/python-all/simple"
+reference = "pypi-mch"
+
+[[package]]
 name = "mypy"
 version = "1.20.2"
 description = "Optional static typing for Python"
@@ -2293,25 +2356,39 @@ reference = "pypi-mch"
 
 [[package]]
 name = "pyfdb"
-version = "0.1.3"
+version = "5.25.0.33"
 description = "Python interface to FDB"
 optional = false
-python-versions = ">=3.9"
+python-versions = ">3.10"
 groups = ["main"]
 files = [
-    {file = "pyfdb-0.1.3-py3-none-any.whl", hash = "sha256:a9d3b69e19fbeb57bb0c6ccbe69d32fe3551e8b1eda4635c36ff6f88eacc2d66"},
-    {file = "pyfdb-0.1.3.tar.gz", hash = "sha256:b070f5dde8de850e82729d03c1e97a2f76281572624826383ac0049b3587352e"},
+    {file = "pyfdb-5.25.0.33-cp311-cp311-macosx_15_0_arm64.whl", hash = "sha256:4dc0680082d931222c90b99c0649d900fe2ef5febb90f12955a521363002c15d"},
+    {file = "pyfdb-5.25.0.33-cp311-cp311-macosx_15_0_x86_64.whl", hash = "sha256:e2dd9d4801205e241bd13f66e6ffa8a7d661a0e3296674ba3d73acfc24ad31ae"},
+    {file = "pyfdb-5.25.0.33-cp311-cp311-manylinux_2_28_aarch64.whl", hash = "sha256:06ace9d7d1b9121a10cef2ea7dfa191c2f8c7cd595f16e88dcb4b7b17514470c"},
+    {file = "pyfdb-5.25.0.33-cp311-cp311-manylinux_2_28_x86_64.whl", hash = "sha256:ae739901138a4d2b62d0da7acb1785307c213df336efd27b112627cf958dd570"},
+    {file = "pyfdb-5.25.0.33-cp312-cp312-macosx_15_0_arm64.whl", hash = "sha256:94141140112dad3b3554562bfa95060994cca8197cd9085b6413c49db9510998"},
+    {file = "pyfdb-5.25.0.33-cp312-cp312-macosx_15_0_x86_64.whl", hash = "sha256:a797469dd160518675d6027bc320a24db36b99f0987653faee6e247ce23c508c"},
+    {file = "pyfdb-5.25.0.33-cp312-cp312-manylinux_2_28_aarch64.whl", hash = "sha256:8af4c6b9d34df3911aece3c947d354894881d7ea7b201dd145e109e9f523b331"},
+    {file = "pyfdb-5.25.0.33-cp312-cp312-manylinux_2_28_x86_64.whl", hash = "sha256:b9bac2c6c82fba6d4410c20e0b2e1590933f2aac218fd17e2b151deb19ea5815"},
+    {file = "pyfdb-5.25.0.33-cp313-cp313-macosx_15_0_arm64.whl", hash = "sha256:866a525af53f5240b36b8f5300f4910428cde465b09cd5e06d192897d2b1ebb6"},
+    {file = "pyfdb-5.25.0.33-cp313-cp313-macosx_15_0_x86_64.whl", hash = "sha256:efa0fbc57e2b1c3f7d63cfa6d8996966ac112c8aab14bfb513c6fa6113b3faec"},
+    {file = "pyfdb-5.25.0.33-cp313-cp313-manylinux_2_28_aarch64.whl", hash = "sha256:6ecde1efc3dcee0fc92508f3a86f49fd532be9e40ab6c631747009d2f2c9cafe"},
+    {file = "pyfdb-5.25.0.33-cp313-cp313-manylinux_2_28_x86_64.whl", hash = "sha256:34eba5da2e86dfaae173bf017d1b849ce577859930a148e92e95563c6ede6656"},
+    {file = "pyfdb-5.25.0.33-cp314-cp314-macosx_15_0_arm64.whl", hash = "sha256:77ef40cd3ff9116cc9b13b492bcf90679de0b1dc29604a91f6a14b030847b392"},
+    {file = "pyfdb-5.25.0.33-cp314-cp314-macosx_15_0_x86_64.whl", hash = "sha256:357635b48c8148346ae25d0189eb692d886ae1aab3b8713454dfc99566bf3113"},
+    {file = "pyfdb-5.25.0.33-cp314-cp314-manylinux_2_28_aarch64.whl", hash = "sha256:c2519aeec3d4120fe175461fc67ad41ba46ae79884a8ab033f159a8d9602981e"},
+    {file = "pyfdb-5.25.0.33-cp314-cp314-manylinux_2_28_x86_64.whl", hash = "sha256:e17b26881819ac60c5d29c52df3d49b5e98548fadb39452193a6c286c7de6197"},
 ]
 
 [package.dependencies]
-cffi = "*"
-eccodes = ">=2.39.1"
-findlibs = "*"
-packaging = "*"
+fdb5lib = "5.25.0.33"
+findlibs = ">=0.1.2"
+PyYAML = ">=6.0.3"
 
 [package.extras]
-dev = ["black", "flake8", "isort", "tox (>=4.19)"]
-test = ["gitpython", "pytest", "pytest-cov", "pytest-flakes"]
+dev = ["black", "flake8", "isort"]
+docs = ["Sphinx", "autoapi", "breathe", "requests", "sphinx-autoapi", "sphinx-book-theme", "sphinxcontrib-mermaid"]
+test = ["Sybil[pytest]", "gitpython", "pytest", "pytest-cov", "pytest-flakes"]
 
 [package.source]
 type = "legacy"
@@ -2510,7 +2587,7 @@ version = "6.0.3"
 description = "YAML parser and emitter for Python"
 optional = false
 python-versions = ">=3.8"
-groups = ["dev"]
+groups = ["main", "dev"]
 files = [
     {file = "PyYAML-6.0.3-cp38-cp38-macosx_10_13_x86_64.whl", hash = "sha256:c2514fceb77bc5e7a2f7adfaa1feb2fb311607c9cb518dbc378688ec73d8292f"},
     {file = "PyYAML-6.0.3-cp38-cp38-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:9c57bb8c96f6d1808c030b1687b9b5fb476abaa47f0db9c0101f5e9f394e97f4"},
@@ -3147,4 +3224,4 @@ reference = "pypi-mch"
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.11"
-content-hash = "64e1aa8a8f282427e817a5fd4a416032c423b69c749cf24ab1b69cd8897352b3"
+content-hash = "0b5190c6c6ec1a57fb5368c0d7913f7193d7266645277f88f9865a140a9e05ab"
