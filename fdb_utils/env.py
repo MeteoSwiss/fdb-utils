@@ -7,10 +7,11 @@ _logger = logging.getLogger(__name__)
 
 
 def validate_environment() -> None:
-    if not any(var in os.environ for var in ('FDB_CONFIG_FILE', 'FDB5_CONFIG_FILE', 'FDB5_CONFIG')):
-        raise RuntimeError("FDB config is unset, set either FDB_CONFIG_FILE, FDB5_CONFIG_FILE or FDB5_CONFIG.")
-    if not ('FDB5_HOME' in os.environ or 'FDB5_DIR' in os.environ):
-        raise RuntimeError("Path to FDB5 library is undefined, set either FDB5_HOME or FDB5_DIR.")
+    # FDB5_CONFIG_FILE and FDB5_CONFIG are deprecated, but FDB still reads them.
+    if not any(var in os.environ for var in ('FDB_CONFIG_FILE', 'FDB_CONFIG', 'FDB5_CONFIG_FILE', 'FDB5_CONFIG')):
+        raise RuntimeError("FDB config is unset, set either FDB_CONFIG_FILE or FDB_CONFIG.")
+    if not any(var in os.environ for var in ('FDB_HOME', 'FDB5_HOME', 'FDB5_DIR')):
+        raise RuntimeError("Path to FDB is undefined, set either FDB_HOME, FDB5_HOME or FDB5_DIR.")
 
 
 def fdb_info() -> None:
