@@ -86,9 +86,11 @@ def _set_fdb_config():
     config_template = WORKDIR / 'resource' / 'config-template.yaml'
     new_config = WORKDIR / 'resource' /'config.yaml'
 
-    if env_config := os.getenv("FDB5_CONFIG_FILE"):
-        print(f"FDB5_CONFIG_FILE already set: {env_config}")
-        config_template = env_config
+    # Tests use only the test FDB config: they archive into the FDB.
+    # FDB reads FDB_CONFIG and FDB_CONFIG_FILE before the deprecated FDB5_ forms.
+    # FDB_ROOT_DIRECTORY replaces all roots of the config.
+    for env_var in ("FDB_CONFIG", "FDB5_CONFIG", "FDB_CONFIG_FILE", "FDB5_CONFIG_FILE", "FDB_ROOT_DIRECTORY"):
+        os.environ.pop(env_var, None)
 
     with open(config_template, 'r') as f:
         try:
@@ -96,9 +98,7 @@ def _set_fdb_config():
         except yaml.YAMLError as exc:
             print(exc)
 
-    if not env_config:
-        loaded['schema']=str(schema)
-
+    loaded['schema']=str(schema)
     loaded['spaces'][0]['roots'][0]['path']=str(fdb_root)
 
     with open(new_config, 'w') as stream:
@@ -107,9 +107,9 @@ def _set_fdb_config():
         except yaml.YAMLError as exc:
             print(exc)
 
-    os.environ['FDB5_CONFIG_FILE'] = str(new_config)
+    os.environ['FDB_CONFIG_FILE'] = str(new_config)
 
-    print("FDB5_CONFIG_FILE: %s" % os.getenv("FDB5_CONFIG_FILE", 'unset'))
+    print("FDB_CONFIG_FILE: %s" % new_config)
 
 
 

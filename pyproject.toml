@@ -1,7 +1,7 @@
 [tool.poetry]
 name = "fdb-utils"
 # Define <major>.<minor>.<patch> and aligne it with the newly created tag
-version = "1.5.9"
+version = "1.6.0"
 description = "Python library for users and admins of FDB."
 authors = ["Victoria Cherkas <victoria.cherkas@meteoswiss.ch>"]
 readme = "README.rst"
@@ -28,9 +28,7 @@ python = ">=3.11"
 typer = "^0.16"
 eccodes = "^2.47"
 matplotlib = "^3.10"
-pyfdb = "^0.1.3"
-packaging = "^24.1"
-cffi = "^1.16.0"
+pyfdb = "^5.25"
 
 [tool.poetry.group.dev.dependencies]
 mypy = "^1.6.1"
@@ -43,7 +41,7 @@ sphinx = ">=8.0"
 sphinx-autoapi = "^3.0.0"
 yapf = "^0.40.2"
 python-dotenv = "^1.0.1"
-eccodeslib = "~2.47.3.21"
+eccodeslib = "~2.50.0.33"
 
 [tool.pytest.ini_options]
 testpaths = [

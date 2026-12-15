@@ -18,6 +18,7 @@ def mock_fdb_wipe_exe(tmp_path, monkeypatch):
     fdb_wipe_exe = tmp_path / "bin" / "fdb-wipe"
     os.mkdir(tmp_path / "bin")
     fdb_wipe_exe.write_text("fake fdb-wipe executable content")
+    monkeypatch.delenv("FDB_HOME", raising=False)
     monkeypatch.delenv("FDB5_HOME", raising=False)
     monkeypatch.setenv("FDB5_DIR", str(tmp_path))
     return str(fdb_wipe_exe)
@@ -101,7 +102,7 @@ def test_fdb_definitions(tmp_path: Path, data_dir: Path, fdb):
         "time": "0600",
     }
 
-    keys_in_fdb: list[dict] = [item["keys"] for item in fdb.list(request, True, True)]
+    keys_in_fdb: list[dict] = [item.combined_key() for item in fdb.list(request, include_masked=True)]
 
     reduced_keys_in_fdb = [
         {key: item.get(key, '') for key in archived_metadata[0].keys()} for item in keys_in_fdb

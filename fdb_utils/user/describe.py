@@ -96,8 +96,8 @@ def list_all_values(*filter_keys: str, **filter_by_values: str) -> dict[str, set
 
     result: dict[str, set[str | int]] = {}
 
-    for el in pyfdb.list(request, True, True):
-        el_keys = el.get("keys", {})
+    for el in pyfdb.FDB().list(request, include_masked=True):
+        el_keys = el.combined_key()
 
         keys_to_process = filter_keys if filter_keys else el_keys.keys()
 
@@ -124,10 +124,10 @@ def get_archived_forecasts(request: dict | None = None) -> list[datetime]:
             'number': '1'
         }
 
-    datetime_keys = {
-        f"{el['keys']['date']}:{el['keys']['time']}"
-        for el in pyfdb.list(request, True, True)
-    }
+    datetime_keys = set()
+    for el in pyfdb.FDB().list(request, include_masked=True):
+        el_keys = el.combined_key()
+        datetime_keys.add(f"{el_keys['date']}:{el_keys['time']}")
 
     fc_datetimes = []
 
