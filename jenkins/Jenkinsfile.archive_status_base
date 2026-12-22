@@ -25,7 +25,7 @@ pipeline {
     }
 
     environment {
-        UENV_VERSION = "fdb/5.25:3109567502@linard" // commit: https://github.com/C2SM/software-stack-recipes/pull/88/changes/d8c605d8f438ae687217df975d3785b65b9a3e34
+        UENV_VERSION = "fdb/5.25:v1"
         POETRY_VERSION = '2.2.1'
         POETRY_VIRTUALENVS_CREATE = 'true'
         POETRY_VIRTUALENVS_IN_PROJECT = 'true'
@@ -35,7 +35,7 @@ pipeline {
         stage('setup python env') {
             steps {
                 sh '''#!/usr/bin/env bash
-                uenv image pull build::${UENV_VERSION}
+                uenv image pull ${UENV_VERSION}
                 echo "Installing poetry in venv at \$(pwd)/.venv-poetry"
                 uenv run --view=realtime ${UENV_VERSION} -- python -m venv .venv-poetry
                 uenv run --view=realtime ${UENV_VERSION} -- .venv-poetry/bin/pip install poetry==${POETRY_VERSION}
